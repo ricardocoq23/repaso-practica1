@@ -1,0 +1,12 @@
+{
+  "name": "gestor-escolar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema de gestión de actividades escolares con MVC y SQLite",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node backend/servidor.js"
+  }
+}
